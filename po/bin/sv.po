@@ -6,20 +6,22 @@
 # Daniel Nylander <po@danielnylander.se>, 2006.
 # Anders Jonsson <anders.jonsson@norsjovallen.se>, 2021, 2025.
 # Daniel Nylander <daniel@danielnylander.se>, 2025.
+# Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: po4a\n"
 "Report-Msgid-Bugs-To: martin.quinson@debian.org\n"
 "POT-Creation-Date: 2025-08-21 00:24+0200\n"
-"PO-Revision-Date: 2025-11-24 08:53+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
+"PO-Revision-Date: 2027-01-01 18:32+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/po4a/po4a/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Poedit-Language: Swedish\n"
 "X-Poedit-Country: Sweden\n"
 
@@ -76,8 +78,9 @@ msgid ""
 "separators. Disabling tablecells and falling back to block mode for this "
 "table."
 msgstr ""
-"Po4a:s tabellcellsläge stöder endast tabeller i PSV-format med avgränsande '|"
-"'. Inaktiverar tabellceller och återgår till blockläge för denna tabell."
+"Po4a:s tabellcellsläge stöder endast tabeller i PSV-format med avgränsande "
+"'|'. Inaktiverar läget tablecells och återgår till blockläge för den här "
+"tabellen."
 
 #: ../../lib/Locale/Po4a/AsciiDoc.pm:1063
 msgid ""
@@ -134,7 +137,7 @@ msgstr "ini: INI-format."
 
 #: ../../lib/Locale/Po4a/Chooser.pm:69
 msgid "kernelhelp: Help messages of each kernel compilation option."
-msgstr "kernelhelp: Hjälpmeddelanden för varje byggnationsflagga för kärnan."
+msgstr "kernelhelp: Hjälptexter för kärnans kompileringsalternativ."
 
 #: ../../lib/Locale/Po4a/Chooser.pm:71
 msgid "latex: LaTeX format."
@@ -142,7 +145,7 @@ msgstr "latex: LaTeX-format."
 
 #: ../../lib/Locale/Po4a/Chooser.pm:73
 msgid "man: Good old manual page format."
-msgstr "man: Gamla goda manualsideformatet."
+msgstr "man: Det gamla, välbekanta manualsidesformatet."
 
 #: ../../lib/Locale/Po4a/Chooser.pm:75
 msgid "org: document format for Org mode."
@@ -244,7 +247,7 @@ msgstr ""
 
 #: ../../lib/Locale/Po4a/Man.pm:600
 msgid "Invalid 'unknown_macros' value. Must be one of:\n"
-msgstr "Felaktigt \"unknown_macros\"-värde. Måste någon av:\n"
+msgstr "Ogiltigt värde för \"unknown_macros\". Måste vara ett av följande:\n"
 
 #: ../../lib/Locale/Po4a/Man.pm:666
 msgid ""
@@ -266,8 +269,8 @@ msgid ""
 "This file was generated with docbook-to-man. Translate the source file with "
 "the sgml module of po4a."
 msgstr ""
-"Denna fel genererades med docbook-to-man. Översätt källfilen med sgml-"
-"modulen av po4a."
+"Denna fil genererades med docbook-to-man. Översätt källfilen med sgml-"
+"modulen i po4a."
 
 #: ../../lib/Locale/Po4a/Man.pm:695
 msgid ""
@@ -283,7 +286,8 @@ msgid ""
 "This file was generated with %s. You should translate the source file, but "
 "continuing anyway."
 msgstr ""
-"Denna fil genererades av %s. Du bör översätta källfilen men fortsätter ändå."
+"Denna fil genererades med %s. Du bör översätta källfilen, men körningen "
+"fortsätter ändå."
 
 #: ../../lib/Locale/Po4a/Man.pm:716
 msgid ""
@@ -299,8 +303,8 @@ msgid ""
 "This file contains the line '%s'. You should translate the source file, but "
 "continuing anyway."
 msgstr ""
-"Denna fil innehåller raden \"%s\". Du bör översätta källfilen men fortsätter "
-"ändå."
+"Denna fil innehåller raden \"%s\". Du bör översätta källfilen, men körningen "
+"fortsätter ändå."
 
 #: ../../lib/Locale/Po4a/Man.pm:813
 #, perl-format
@@ -309,7 +313,7 @@ msgid ""
 "remove the font modifier '%s', or integrate a \\f font modifier in the "
 "following command ('%s'), but continuing anyway."
 msgstr ""
-"po4a har inte stöd för typsnittsmodifierare följt av ett kommando.  Du bör "
+"Typsnittsmodifierare som följs av ett kommando kan störa po4a.  Du bör "
 "antingen ta bort typsnittsmodifieraren \"%s\" eller integrera en "
 "typsnittsmodifierare, \\f,  i följande kommando (\"%s\"). Fortsätter trots "
 "detta."
@@ -1044,7 +1048,7 @@ msgstr "Po4a-huvudet för %s definierar inte positionen."
 
 #: ../../lib/Locale/Po4a/TransTractor.pm:735
 msgid "No ending boundary given in the po4a header, but mode=after."
-msgstr "Inget avslutande gräns angavs i po4a-huvudet, men mode=after."
+msgstr "Ingen slutgräns angavs i po4a-huvudet, men mode=after."
 
 #: ../../lib/Locale/Po4a/TransTractor.pm:739
 msgid "No position needed when mode=eof."
@@ -1505,7 +1509,7 @@ msgstr "Ej tolkningsbart argument \"%s\" (%s)."
 
 #: ../../po4a:1439
 msgid "The translated and master file are the same."
-msgstr "Översattning och huvudfil är samma."
+msgstr "Den översatta filen och huvudfilen är samma fil."
 
 #: ../../po4a:1481
 #, perl-format
